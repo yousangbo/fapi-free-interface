@@ -29,12 +29,14 @@
 - **文档**: `https://api.lolimi.cn/doc/HHJJ`
 - **测试链接**: `hhttps://api.lolimi.cn/API/60s/gold_price`
 <img src="https://api.lolimi.cn/API/60s/gold_price" width="200">
+
 ## 摸鱼日报
 - **API地址**: `https://api.lolimi.cn/API/60s/moyu_calendar`
 - **文档**: `https://api.lolimi.cn/doc/myrb`
 - **测试链接**: `https://api.lolimi.cn/API/60s/moyu_calendar`
 - **图片效果如下**
  <img src="https://api.lolimi.cn/API/60s/moyu_calendar" width="200">
+ 
 ## 60秒图片
 - **API地址**: `https://api.lolimi.cn/API/60s/daily_news`
 - **文档**: `https://api.lolimi.cn/doc/60simg`
